@@ -1,47 +1,43 @@
-# Projeto Playground Function
+<p align="center">
+  <img src="https://cdn.simpleicons.org/javascript/8B5CF6" width="96" alt="Playground Functions">
+</p>
 
-Este é um projeto que envolve a resolução de problemas de lógica utilizando javaScript.
+<h1 align="center">Playground Functions</h1>
 
-## Dependências
+<p align="center">
 
-O projeto utiliza as seguintes dependências:
+![linguagem](https://img.shields.io/badge/linguagem-JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![stack](https://img.shields.io/badge/stack-Jest-C21325?logo=jest&logoColor=white)
+![status](https://img.shields.io/badge/status-concluído-2EA44F)
 
-- "jest": "26.1.0"
-- "eslint": "6.8.0"
-- "eslint-config-airbnb": "18.2.0"
-- "eslint-plugin-editorconfig": "2.1.3"
-- "eslint-plugin-import": "2.22.1"
-- "eslint-plugin-sonarjs": "0.5.0"
-- "eslint-config-trybe-fundamentals": "1.1.0"
+</p>
 
-```json
-  "devDependencies": {
-    "jest": "26.1.0",
-    "eslint": "6.8.0",
-    "eslint-config-airbnb": "18.2.0",
-    "eslint-plugin-editorconfig": "2.1.3",
-    "eslint-plugin-import": "2.22.1",
-    "eslint-plugin-sonarjs": "0.5.0"
-  }
+> Resolução de desafios de lógica de programação em JavaScript.
+
+> [!NOTE]
+> Projeto desenvolvido durante o curso de Desenvolvimento Web da [Trybe](https://www.betrybe.com/). Veja todos os projetos do curso em [trybe-learning](https://github.com/antonioclp/trybe-learning).
+
+## Requisitos
+
+- Node.js 16 ou superior
+- npm
+
+## Como executar
+
+```bash
+git clone https://github.com/antonioclp/project-playground-functions.git
+cd project-playground-functions
+npm install
 ```
 
-## Scripts
+## Testes
 
-O projeto possui os seguintes scripts:
-
-- `test`: Executa os testes utilizando o Jest.
-- `lint`: Executa a verificação de linting utilizando o ESLint.
-
-```json
- "scripts": {
-    "test": "jest",
-    "lint": "eslint --no-inline-config --no-error-on-unmatched-pattern -c .eslintrc.json . --ext .js, .jsx"
-  }
+```bash
+npm test
 ```
 
-## Como Utilizar
+## Autoria
 
-1. Clone o repositório em sua máquina local.
-2. Instale as dependências do projeto utilizando o comando `npm install`.
-3. Execute os testes utilizando o comando `npm test`.
-4. Verifique o linting do código utilizando o comando `npm run lint`.
+Desenvolvido por **Antonio Santana**.
+
+[LinkedIn](https://www.linkedin.com/in/antoniosgn/) · [GitHub](https://github.com/antonioclp)
